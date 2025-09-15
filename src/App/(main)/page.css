@@ -1,0 +1,166 @@
+.hero {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: -1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  color: white;
+  text-align: center;
+  top: 40%;
+  transform: translateY(-40%);
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  opacity: 0;
+  color: black;
+  transform: translateX(-100%);
+  animation: slideInLeft 1s ease forwards;
+}
+
+.hero-content p {
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+  max-width: 630px;
+  margin-left: auto;
+  margin-right: auto;
+  opacity: 0;
+  color: rgb(81, 5, 11);
+  transform: translateX(100%);
+  animation: slideInRight 1s ease forwards;
+  animation-delay: 0.5s;
+}
+
+.hero-content button {
+  padding: 0.8rem 1.5rem;
+  font-size: 1rem;
+  background-color: #ff9800;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  color: white;
+  opacity: 0;
+  transform: translateX(100%);
+  animation: slideInRight 1s ease forwards;
+  animation-delay: 0.8s;
+}
+
+/* Keyframes */
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-100%);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(100%);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+
+/* featured section----------------------- */
+.featured_products{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 200px;
+  gap: 10px;
+  height: 90vh;
+}
+.featured_products h1{
+  font-size: 40px;
+}
+.featured_products .p{
+  font-size: 16px;
+  margin-bottom: 50px;
+}
+
+.popular_item{
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+}
+.featured_products button {
+  padding: 10px 60px;
+  border: none;
+  border-radius: 30px;
+  background-color: #ff9800;
+  font-size: 20px;
+  cursor: pointer;
+  transition: transform 0.3s ease; /* smooth animation */
+}
+
+.featured_products button:hover {
+  transform: scale(1.05);  /* slightly bigger on hover */
+}
+/* ----testimonials----------------------------------------------------------------- */
+.testimonials {
+  width: 80%;
+  margin: 40px auto; /* center horizontally */
+  overflow: hidden;
+  padding: 40px 0;
+  background: #f9f9f9;
+  border-radius: 12px;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+  animation: slide 20s linear infinite;
+}
+
+/* Each card */
+.cards > div {
+  min-width: 250px;
+  max-width: 250px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+  flex-shrink: 0;
+}
+
+/* Animation */
+@keyframes slide {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+.cards > div:nth-child(1) { background: #ffebee; }   /* light pink */
+.cards > div:nth-child(2) { background: #e8f5e9; }   /* light green */
+.cards > div:nth-child(3) { background: #e3f2fd; }   /* light blue */
+.cards > div:nth-child(4) { background: #fff3e0; }   /* light orange */
+.cards > div:nth-child(5) { background: #f3e5f5; }   /* light purple */
+
+/* Duplicate set also gets same colors */
+.cards > div:nth-child(6) { background: #ffebee; }
+.cards > div:nth-child(7) { background: #e8f5e9; }
+.cards > div:nth-child(8) { background: #e3f2fd; }
+.cards > div:nth-child(9) { background: #fff3e0; }
+.cards > div:nth-child(10){ background: #f3e5f5; }

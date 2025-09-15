@@ -1,0 +1,60 @@
+.offerproducts {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Full video */
+.offer-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+}
+
+/* Overlay */
+.video-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 2;
+}
+
+/* Products in a row */
+.products-row {
+  display: flex;
+  flex-wrap: wrap;   /* wrap if screen small */
+  gap: 20px;         /* space between cards */
+  justify-content: center;
+  z-index: 3;
+  padding: 20px;
+}
+/* Only Items inside OfferProducts */
+.offerproducts .item {
+  background-color: rgba(255, 255, 255, 0.1); /* transparent */
+  color: white;
+}
+
+.offerproducts .item p {
+  color: white;
+}
+
+.offerproducts .item-price-new {
+  color: #ffcc00; /* yellow for new price */
+}
+
+.offerproducts .item-price-old {
+  color: #d3d3d3; /* faded white */
+}
+

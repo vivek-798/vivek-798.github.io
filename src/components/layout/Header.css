@@ -1,0 +1,90 @@
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 60px;
+  width: 90%;                  /* takes up most width, but not full */
+  /* margin: 20px auto;           centered */
+  padding: 0px 10px;          /* smaller padding */
+
+  background: rgba(128, 128, 128, 0.5); /* semi-transparent gray */
+  border-radius: 50px;         /* pill shape */
+  backdrop-filter: blur(12px); /* glassmorphism effect */
+  -webkit-backdrop-filter: blur(12px);
+
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1); /* soft shadow */
+}
+
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-left: 20px;
+}
+.nav-logo p {
+  font-family: 'Fredoka', sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  color: #020817;
+}
+.nav-menu {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  flex-direction: row;
+  gap: 50px;
+  font-size: 20px;
+  font-weight: 500;
+}
+.nav-menu li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  color: white; /* default color */
+  cursor: pointer;
+  transition: color 0.3s;
+}
+.nav-menu li:hover{
+    color: #FFF59E;
+}
+.nav-menu li.active {
+  color: #FFF59E; /* active color */
+}
+
+
+.nav-login-cart{
+    display: flex;
+    align-items: center;
+    gap: 45px;
+}
+.nav-login-cart button{
+    width: 144px;
+    height: 44px;
+    outline: none;
+    border: none;
+    background-color: #FFF59E;
+    margin-right: 20px;
+    border-radius: 30px;
+    font-size: 20px;
+    transition: all 1s ease-in-out;
+}
+.nav-login-cart button:hover{
+    background-color: #cfc885;
+}
+.nav-cart-count{
+    width: 22px;
+    height: 22px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top:-23px ;
+    margin-left: -53px;
+    border-radius: 11px;
+    font-size: 14px;
+    background: red;
+    color: white;
+}
+
