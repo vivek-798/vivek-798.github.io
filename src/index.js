@@ -3,11 +3,17 @@ import ReactDOM from 'react-dom/client';
 import './index.css';
 import App from './App';
 import reportWebVitals from './reportWebVitals';
+// import { ProductProvider } from './App/Context/Product-context';
+import ProductContextProvider from './App/Context/ProductContext';
+
+
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <React.StrictMode>
-    <App />
+    <ProductContextProvider>
+      <App />
+    </ProductContextProvider>
   </React.StrictMode>
 );
 
